@@ -125,6 +125,8 @@ body {
 .app-container {
   max-width: 2000px;
   margin: 0 auto;
+  margin-left: 30px;
+  margin-right: 30px;
   padding: 1.5rem 1rem 3rem 1rem;
 }
 
@@ -233,9 +235,9 @@ body {
   padding: 1.75rem 0 0.5rem 0;
 }
 
-.hero-tagline h2 {
+.hero-tagline h1 {
   font-family: var(--font-display);
-  font-size: 1.85rem;
+  font-size: 2.85rem;
   font-weight: 700;
   color: var(--text-main);
   margin-bottom: 0.5rem;
@@ -740,6 +742,7 @@ body.dark-theme .action-btn.playing {
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
   padding: 1.5rem;
+  margin: 15px;
 }
 
 .guidance-header {
