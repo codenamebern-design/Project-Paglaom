@@ -1071,6 +1071,7 @@ body.dark-theme .saved-action-btn.delete-btn:hover {
 @media (max-width: 768px) {
   .app-container {
     padding: 1rem 0.75rem 2rem 0.75rem;
+    margin: 0 auto;
   }
 
   .top-bar {
